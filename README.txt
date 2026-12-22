@@ -51,15 +51,3 @@ OpenCV без графічних вікон. TensorFlow і Keras із метод
 Для трьох програм на Python 3.14 ці дві бібліотеки не потрібні.
 У папці results містяться початкові результати зі звіту.
 
-ДЖЕРЕЛА
-Фото data/dog.jpg — приклад із Darknet
-https://github.com/pjreddie/darknet/blob/master/data/dog.jpg
-Відео data/street.mp4 — перші 6 с прикладу OpenCV, перекодовано в H.264
-https://github.com/opencv/opencv/blob/4.x/samples/data/vtest.avi
-ResNet-50 (IMAGENET1K_V2), офіційні ваги TorchVision
-https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet50.html
-https://download.pytorch.org/models/resnet50-11ad3fa6.pth
-YOLOv3, офіційні ваги ImageAI
-https://github.com/OlafenwaMoses/ImageAI/releases/download/3.0.0-pretrained/yolov3.pt
-Бібліотека ImageAI
-https://github.com/OlafenwaMoses/ImageAI
