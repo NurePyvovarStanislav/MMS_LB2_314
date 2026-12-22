@@ -1,0 +1,60 @@
+Frame 001 | total=5 | car=1 person=4
+Frame 002 | total=5 | car=1 person=3 skateboard=1
+Frame 003 | total=4 | car=1 person=3
+Frame 004 | total=4 | car=1 person=3
+Frame 005 | total=6 | car=1 person=3 skateboard=2
+Frame 006 | total=5 | car=1 person=3 truck=1
+Frame 007 | total=5 | car=1 person=3 truck=1
+Frame 008 | total=6 | car=1 person=3 skateboard=1 truck=1
+Frame 009 | total=5 | car=1 person=3 truck=1
+Frame 010 | total=6 | car=1 person=3 skateboard=1 truck=1
+Frame 011 | total=6 | car=1 person=4 truck=1
+Frame 012 | total=6 | car=1 person=4 truck=1
+Frame 013 | total=6 | car=1 person=4 truck=1
+Frame 014 | total=6 | car=1 person=4 truck=1
+Frame 015 | total=6 | car=1 person=4 truck=1
+Frame 016 | total=6 | car=1 person=4 truck=1
+Frame 017 | total=8 | car=1 person=6 truck=1
+Frame 018 | total=7 | car=1 person=5 truck=1
+Frame 019 | total=6 | car=1 person=5
+Frame 020 | total=6 | car=1 person=5
+Frame 021 | total=6 | car=1 person=5
+Frame 022 | total=7 | car=1 person=6
+Frame 023 | total=7 | car=1 person=6
+Frame 024 | total=7 | car=1 person=6
+Frame 025 | total=6 | car=1 person=5
+Frame 026 | total=7 | car=1 person=6
+Frame 027 | total=7 | car=1 person=6
+Frame 028 | total=5 | car=1 person=4
+Frame 029 | total=5 | car=1 person=4
+Frame 030 | total=4 | car=1 person=3
+Frame 031 | total=6 | car=1 person=5
+Frame 032 | total=6 | car=1 person=5
+Frame 033 | total=5 | car=1 person=4
+Frame 034 | total=5 | car=1 person=4
+Frame 035 | total=6 | car=1 person=5
+Frame 036 | total=6 | car=1 person=5
+Frame 037 | total=6 | car=1 person=5
+Frame 038 | total=6 | car=1 person=5
+Frame 039 | total=6 | car=1 person=5
+Frame 040 | total=7 | car=1 person=6
+Frame 041 | total=7 | car=1 person=6
+Frame 042 | total=7 | car=1 person=6
+Frame 043 | total=7 | car=1 person=6
+Frame 044 | total=6 | car=1 person=5
+Frame 045 | total=6 | car=1 person=5
+Frame 046 | total=6 | car=1 person=5
+Frame 047 | total=6 | car=1 person=5
+Frame 048 | total=7 | car=1 person=5 skateboard=1
+Frame 049 | total=6 | car=1 person=5
+Frame 050 | total=6 | car=1 person=5
+Frame 051 | total=6 | car=1 person=5
+Frame 052 | total=6 | car=1 person=5
+Frame 053 | total=6 | car=1 person=5
+Frame 054 | total=6 | car=1 person=5
+Frame 055 | total=7 | car=1 person=6
+Frame 056 | total=6 | car=1 person=5
+Frame 057 | total=7 | car=1 person=6
+Frame 058 | total=5 | car=1 person=4
+Frame 059 | total=7 | car=1 person=6
+Frame 060 | total=7 | car=1 person=6

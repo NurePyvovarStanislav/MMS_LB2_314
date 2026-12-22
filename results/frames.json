@@ -1,0 +1,4290 @@
+[
+  {
+    "frame": 1,
+    "time_s": 0.0,
+    "total": 5,
+    "counts": {
+      "person": 4,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          499,
+          156,
+          529,
+          231
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          251,
+          217,
+          282,
+          307
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          641,
+          238,
+          683,
+          321
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 97.21,
+        "box_points": [
+          437,
+          177,
+          458,
+          202
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.1,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 2,
+    "time_s": 0.1,
+    "total": 5,
+    "counts": {
+      "person": 3,
+      "car": 1,
+      "skateboard": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          498,
+          158,
+          529,
+          233
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          253,
+          217,
+          299,
+          308
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          634,
+          239,
+          681,
+          321
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.17,
+        "box_points": [
+          732,
+          48,
+          768,
+          96
+        ]
+      },
+      {
+        "name": "skateboard",
+        "percentage_probability": 99.59,
+        "box_points": [
+          505,
+          228,
+          519,
+          236
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 3,
+    "time_s": 0.2,
+    "total": 4,
+    "counts": {
+      "person": 3,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          254,
+          215,
+          304,
+          312
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          496,
+          159,
+          528,
+          234
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.97,
+        "box_points": [
+          631,
+          239,
+          675,
+          322
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.18,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 4,
+    "time_s": 0.3,
+    "total": 4,
+    "counts": {
+      "person": 3,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          494,
+          159,
+          521,
+          234
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.94,
+        "box_points": [
+          616,
+          239,
+          650,
+          322
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.96,
+        "box_points": [
+          271,
+          213,
+          309,
+          308
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.21,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 5,
+    "time_s": 0.4,
+    "total": 6,
+    "counts": {
+      "person": 3,
+      "car": 1,
+      "skateboard": 2
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          599,
+          241,
+          648,
+          323
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          492,
+          158,
+          518,
+          237
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          280,
+          202,
+          316,
+          303
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.22,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      },
+      {
+        "name": "skateboard",
+        "percentage_probability": 99.86,
+        "box_points": [
+          498,
+          230,
+          514,
+          238
+        ]
+      },
+      {
+        "name": "skateboard",
+        "percentage_probability": 99.89,
+        "box_points": [
+          600,
+          304,
+          621,
+          320
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 6,
+    "time_s": 0.5,
+    "total": 5,
+    "counts": {
+      "person": 3,
+      "car": 1,
+      "truck": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          591,
+          235,
+          644,
+          328
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          485,
+          160,
+          515,
+          241
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          281,
+          202,
+          321,
+          303
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.29,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      },
+      {
+        "name": "truck",
+        "percentage_probability": 83.2,
+        "box_points": [
+          647,
+          39,
+          733,
+          101
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 7,
+    "time_s": 0.6,
+    "total": 5,
+    "counts": {
+      "person": 3,
+      "car": 1,
+      "truck": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          484,
+          162,
+          515,
+          242
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          283,
+          202,
+          325,
+          308
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.86,
+        "box_points": [
+          592,
+          235,
+          625,
+          326
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.35,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      },
+      {
+        "name": "truck",
+        "percentage_probability": 82.17,
+        "box_points": [
+          647,
+          38,
+          733,
+          101
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 8,
+    "time_s": 0.7,
+    "total": 6,
+    "counts": {
+      "person": 3,
+      "car": 1,
+      "truck": 1,
+      "skateboard": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          482,
+          164,
+          511,
+          242
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          584,
+          239,
+          610,
+          323
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          290,
+          204,
+          331,
+          306
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.36,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      },
+      {
+        "name": "truck",
+        "percentage_probability": 81.65,
+        "box_points": [
+          647,
+          39,
+          733,
+          101
+        ]
+      },
+      {
+        "name": "skateboard",
+        "percentage_probability": 99.8,
+        "box_points": [
+          591,
+          315,
+          607,
+          326
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 9,
+    "time_s": 0.8,
+    "total": 5,
+    "counts": {
+      "person": 3,
+      "car": 1,
+      "truck": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          477,
+          165,
+          507,
+          242
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.87,
+        "box_points": [
+          300,
+          210,
+          332,
+          299
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.95,
+        "box_points": [
+          573,
+          235,
+          605,
+          326
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.38,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      },
+      {
+        "name": "truck",
+        "percentage_probability": 80.38,
+        "box_points": [
+          647,
+          39,
+          733,
+          101
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 10,
+    "time_s": 0.9,
+    "total": 6,
+    "counts": {
+      "person": 3,
+      "car": 1,
+      "truck": 1,
+      "skateboard": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          307,
+          208,
+          337,
+          296
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          556,
+          235,
+          605,
+          328
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          473,
+          162,
+          504,
+          243
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.41,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      },
+      {
+        "name": "truck",
+        "percentage_probability": 79.04,
+        "box_points": [
+          647,
+          39,
+          733,
+          101
+        ]
+      },
+      {
+        "name": "skateboard",
+        "percentage_probability": 99.76,
+        "box_points": [
+          483,
+          236,
+          499,
+          243
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 11,
+    "time_s": 1.0,
+    "total": 6,
+    "counts": {
+      "person": 4,
+      "car": 1,
+      "truck": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          547,
+          234,
+          579,
+          326
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          465,
+          170,
+          501,
+          245
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          312,
+          204,
+          354,
+          293
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 97.43,
+        "box_points": [
+          750,
+          294,
+          767,
+          416
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.4,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      },
+      {
+        "name": "truck",
+        "percentage_probability": 79.54,
+        "box_points": [
+          647,
+          39,
+          733,
+          101
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 12,
+    "time_s": 1.1,
+    "total": 6,
+    "counts": {
+      "person": 4,
+      "car": 1,
+      "truck": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          541,
+          237,
+          567,
+          326
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          461,
+          171,
+          495,
+          247
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          314,
+          204,
+          358,
+          292
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.91,
+        "box_points": [
+          739,
+          291,
+          768,
+          419
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.47,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      },
+      {
+        "name": "truck",
+        "percentage_probability": 76.92,
+        "box_points": [
+          647,
+          39,
+          733,
+          101
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 13,
+    "time_s": 1.2,
+    "total": 6,
+    "counts": {
+      "person": 4,
+      "car": 1,
+      "truck": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          460,
+          169,
+          488,
+          248
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          525,
+          234,
+          564,
+          325
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          320,
+          202,
+          361,
+          291
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.91,
+        "box_points": [
+          734,
+          292,
+          768,
+          413
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.44,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      },
+      {
+        "name": "truck",
+        "percentage_probability": 78.07,
+        "box_points": [
+          647,
+          39,
+          733,
+          101
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 14,
+    "time_s": 1.3,
+    "total": 6,
+    "counts": {
+      "person": 4,
+      "car": 1,
+      "truck": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          449,
+          171,
+          476,
+          248
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          506,
+          234,
+          553,
+          326
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          331,
+          200,
+          371,
+          287
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.96,
+        "box_points": [
+          723,
+          290,
+          768,
+          412
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.46,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      },
+      {
+        "name": "truck",
+        "percentage_probability": 78.09,
+        "box_points": [
+          647,
+          39,
+          734,
+          101
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 15,
+    "time_s": 1.4,
+    "total": 6,
+    "counts": {
+      "person": 4,
+      "car": 1,
+      "truck": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          507,
+          232,
+          535,
+          325
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          447,
+          171,
+          477,
+          254
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.89,
+        "box_points": [
+          718,
+          280,
+          766,
+          407
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          331,
+          199,
+          373,
+          285
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.45,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      },
+      {
+        "name": "truck",
+        "percentage_probability": 78.07,
+        "box_points": [
+          646,
+          39,
+          734,
+          101
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 16,
+    "time_s": 1.5,
+    "total": 6,
+    "counts": {
+      "person": 4,
+      "car": 1,
+      "truck": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          499,
+          236,
+          525,
+          320
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          339,
+          198,
+          381,
+          287
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          710,
+          282,
+          762,
+          401
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.92,
+        "box_points": [
+          444,
+          172,
+          476,
+          251
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.46,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      },
+      {
+        "name": "truck",
+        "percentage_probability": 78.01,
+        "box_points": [
+          647,
+          39,
+          734,
+          101
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 17,
+    "time_s": 1.6,
+    "total": 8,
+    "counts": {
+      "person": 6,
+      "car": 1,
+      "truck": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          482,
+          235,
+          525,
+          323
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          343,
+          196,
+          383,
+          289
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          710,
+          279,
+          756,
+          395
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          440,
+          173,
+          466,
+          250
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.44,
+        "box_points": [
+          757,
+          257,
+          768,
+          399
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.91,
+        "box_points": [
+          735,
+          268,
+          766,
+          396
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.42,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      },
+      {
+        "name": "truck",
+        "percentage_probability": 78.26,
+        "box_points": [
+          646,
+          40,
+          734,
+          101
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 18,
+    "time_s": 1.7,
+    "total": 7,
+    "counts": {
+      "person": 5,
+      "car": 1,
+      "truck": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          465,
+          234,
+          514,
+          322
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          705,
+          279,
+          748,
+          389
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.89,
+        "box_points": [
+          352,
+          198,
+          390,
+          275
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.78,
+        "box_points": [
+          747,
+          271,
+          768,
+          386
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.97,
+        "box_points": [
+          433,
+          174,
+          460,
+          240
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.41,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      },
+      {
+        "name": "truck",
+        "percentage_probability": 78.92,
+        "box_points": [
+          646,
+          40,
+          734,
+          101
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 19,
+    "time_s": 1.8,
+    "total": 6,
+    "counts": {
+      "person": 5,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          463,
+          234,
+          495,
+          317
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          355,
+          197,
+          391,
+          278
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          700,
+          278,
+          746,
+          389
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.94,
+        "box_points": [
+          433,
+          175,
+          460,
+          220
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          737,
+          274,
+          768,
+          388
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.36,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 20,
+    "time_s": 1.9,
+    "total": 6,
+    "counts": {
+      "person": 5,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          358,
+          194,
+          394,
+          277
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          695,
+          274,
+          736,
+          388
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          455,
+          228,
+          487,
+          320
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          727,
+          270,
+          768,
+          383
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 96.62,
+        "box_points": [
+          436,
+          177,
+          457,
+          203
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.34,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 21,
+    "time_s": 2.0,
+    "total": 6,
+    "counts": {
+      "person": 5,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          362,
+          195,
+          398,
+          274
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          686,
+          267,
+          722,
+          379
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          438,
+          231,
+          480,
+          318
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.96,
+        "box_points": [
+          724,
+          269,
+          764,
+          372
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 94.47,
+        "box_points": [
+          436,
+          177,
+          457,
+          202
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.35,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 22,
+    "time_s": 2.1,
+    "total": 7,
+    "counts": {
+      "person": 6,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          363,
+          193,
+          399,
+          273
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          677,
+          265,
+          719,
+          377
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.97,
+        "box_points": [
+          437,
+          231,
+          467,
+          316
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.96,
+        "box_points": [
+          716,
+          266,
+          755,
+          372
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 95.27,
+        "box_points": [
+          436,
+          177,
+          457,
+          202
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.34,
+        "box_points": [
+          406,
+          177,
+          428,
+          204
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.31,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 23,
+    "time_s": 2.2,
+    "total": 7,
+    "counts": {
+      "person": 6,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          364,
+          190,
+          400,
+          272
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          672,
+          265,
+          716,
+          378
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.23,
+        "box_points": [
+          430,
+          226,
+          459,
+          316
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.97,
+        "box_points": [
+          709,
+          266,
+          756,
+          376
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 95.54,
+        "box_points": [
+          436,
+          176,
+          457,
+          202
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 98.73,
+        "box_points": [
+          401,
+          170,
+          429,
+          212
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.35,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 24,
+    "time_s": 2.3,
+    "total": 7,
+    "counts": {
+      "person": 6,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          663,
+          257,
+          706,
+          374
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          701,
+          259,
+          745,
+          370
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.95,
+        "box_points": [
+          371,
+          187,
+          397,
+          273
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          393,
+          180,
+          416,
+          254
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.91,
+        "box_points": [
+          418,
+          241,
+          452,
+          309
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          407,
+          172,
+          453,
+          310
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.4,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 25,
+    "time_s": 2.4,
+    "total": 6,
+    "counts": {
+      "person": 5,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          696,
+          261,
+          735,
+          359
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.97,
+        "box_points": [
+          658,
+          257,
+          697,
+          365
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.94,
+        "box_points": [
+          372,
+          189,
+          397,
+          272
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          392,
+          178,
+          416,
+          257
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          407,
+          171,
+          451,
+          314
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.41,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 26,
+    "time_s": 2.5,
+    "total": 7,
+    "counts": {
+      "person": 6,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          657,
+          255,
+          692,
+          368
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          693,
+          260,
+          731,
+          354
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.69,
+        "box_points": [
+          375,
+          181,
+          403,
+          268
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.95,
+        "box_points": [
+          402,
+          173,
+          450,
+          302
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.77,
+        "box_points": [
+          391,
+          177,
+          414,
+          257
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 94.97,
+        "box_points": [
+          437,
+          175,
+          457,
+          201
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.4,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 27,
+    "time_s": 2.6,
+    "total": 7,
+    "counts": {
+      "person": 6,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          654,
+          256,
+          690,
+          366
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          686,
+          256,
+          724,
+          359
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.87,
+        "box_points": [
+          377,
+          181,
+          405,
+          269
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.06,
+        "box_points": [
+          407,
+          237,
+          436,
+          304
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 97.33,
+        "box_points": [
+          436,
+          174,
+          457,
+          202
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.67,
+        "box_points": [
+          390,
+          176,
+          413,
+          260
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.41,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 28,
+    "time_s": 2.7,
+    "total": 5,
+    "counts": {
+      "person": 4,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          648,
+          255,
+          688,
+          364
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          682,
+          256,
+          720,
+          361
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.94,
+        "box_points": [
+          372,
+          176,
+          416,
+          273
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.41,
+        "box_points": [
+          404,
+          234,
+          432,
+          303
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.38,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 29,
+    "time_s": 2.8,
+    "total": 5,
+    "counts": {
+      "person": 4,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          636,
+          256,
+          677,
+          357
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          377,
+          182,
+          406,
+          268
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          675,
+          252,
+          711,
+          352
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.55,
+        "box_points": [
+          402,
+          232,
+          429,
+          302
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.45,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 30,
+    "time_s": 2.9,
+    "total": 4,
+    "counts": {
+      "person": 3,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          378,
+          180,
+          406,
+          270
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          631,
+          252,
+          673,
+          354
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          672,
+          252,
+          702,
+          345
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.44,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 31,
+    "time_s": 3.0,
+    "total": 6,
+    "counts": {
+      "person": 5,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          627,
+          247,
+          665,
+          352
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          378,
+          179,
+          406,
+          268
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          665,
+          247,
+          701,
+          348
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.41,
+        "box_points": [
+          401,
+          232,
+          429,
+          295
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 97.32,
+        "box_points": [
+          437,
+          175,
+          457,
+          202
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.44,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 32,
+    "time_s": 3.1,
+    "total": 6,
+    "counts": {
+      "person": 5,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          618,
+          249,
+          659,
+          350
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          655,
+          248,
+          694,
+          349
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          378,
+          178,
+          407,
+          266
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.57,
+        "box_points": [
+          405,
+          237,
+          429,
+          294
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 96.98,
+        "box_points": [
+          437,
+          175,
+          456,
+          202
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.42,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 33,
+    "time_s": 3.2,
+    "total": 5,
+    "counts": {
+      "person": 4,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          613,
+          248,
+          655,
+          348
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          649,
+          244,
+          688,
+          345
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          380,
+          177,
+          406,
+          264
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.89,
+        "box_points": [
+          395,
+          188,
+          442,
+          286
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.41,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 34,
+    "time_s": 3.3,
+    "total": 5,
+    "counts": {
+      "person": 4,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          609,
+          245,
+          650,
+          348
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          644,
+          242,
+          675,
+          340
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          380,
+          176,
+          401,
+          263
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 97.11,
+        "box_points": [
+          437,
+          176,
+          457,
+          202
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.41,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 35,
+    "time_s": 3.4,
+    "total": 6,
+    "counts": {
+      "person": 5,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          605,
+          242,
+          645,
+          345
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          389,
+          182,
+          415,
+          267
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          635,
+          241,
+          674,
+          341
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          379,
+          176,
+          400,
+          263
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 97.75,
+        "box_points": [
+          437,
+          176,
+          457,
+          202
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.37,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 36,
+    "time_s": 3.5,
+    "total": 6,
+    "counts": {
+      "person": 5,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          599,
+          241,
+          638,
+          345
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          390,
+          182,
+          417,
+          268
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          634,
+          242,
+          671,
+          339
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          378,
+          178,
+          398,
+          262
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 98.08,
+        "box_points": [
+          437,
+          176,
+          457,
+          203
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.37,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 37,
+    "time_s": 3.6,
+    "total": 6,
+    "counts": {
+      "person": 5,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          390,
+          183,
+          417,
+          262
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          374,
+          178,
+          398,
+          259
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          592,
+          241,
+          634,
+          342
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          623,
+          238,
+          663,
+          342
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.97,
+        "box_points": [
+          409,
+          186,
+          452,
+          275
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.34,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 38,
+    "time_s": 3.7,
+    "total": 6,
+    "counts": {
+      "person": 5,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          391,
+          183,
+          419,
+          262
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          374,
+          179,
+          399,
+          259
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.94,
+        "box_points": [
+          589,
+          240,
+          634,
+          340
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          620,
+          231,
+          656,
+          335
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.91,
+        "box_points": [
+          410,
+          183,
+          455,
+          268
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.33,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 39,
+    "time_s": 3.8,
+    "total": 6,
+    "counts": {
+      "person": 5,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.97,
+        "box_points": [
+          616,
+          236,
+          645,
+          327
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          394,
+          184,
+          421,
+          262
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          373,
+          178,
+          399,
+          258
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          584,
+          234,
+          622,
+          333
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.72,
+        "box_points": [
+          413,
+          182,
+          457,
+          265
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.29,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 40,
+    "time_s": 3.9,
+    "total": 7,
+    "counts": {
+      "person": 6,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          373,
+          178,
+          401,
+          256
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          568,
+          229,
+          607,
+          332
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          605,
+          230,
+          641,
+          327
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          395,
+          186,
+          421,
+          259
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.97,
+        "box_points": [
+          436,
+          172,
+          459,
+          276
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.13,
+        "box_points": [
+          754,
+          269,
+          767,
+          412
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.28,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 41,
+    "time_s": 4.0,
+    "total": 7,
+    "counts": {
+      "person": 6,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          601,
+          228,
+          634,
+          326
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          564,
+          230,
+          606,
+          332
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          438,
+          177,
+          461,
+          274
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          375,
+          179,
+          402,
+          255
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          397,
+          186,
+          420,
+          260
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          732,
+          265,
+          767,
+          403
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.31,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 42,
+    "time_s": 4.1,
+    "total": 7,
+    "counts": {
+      "person": 6,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          440,
+          183,
+          463,
+          268
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          563,
+          228,
+          603,
+          331
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          376,
+          179,
+          403,
+          256
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          597,
+          225,
+          631,
+          328
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          732,
+          275,
+          767,
+          396
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          398,
+          185,
+          421,
+          260
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.3,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 43,
+    "time_s": 4.2,
+    "total": 7,
+    "counts": {
+      "person": 6,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          439,
+          184,
+          465,
+          263
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          376,
+          178,
+          404,
+          255
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          590,
+          224,
+          626,
+          321
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          731,
+          270,
+          768,
+          398
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          560,
+          227,
+          598,
+          324
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          400,
+          183,
+          420,
+          259
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.32,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 44,
+    "time_s": 4.3,
+    "total": 6,
+    "counts": {
+      "person": 5,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          440,
+          183,
+          470,
+          260
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          377,
+          176,
+          404,
+          256
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.97,
+        "box_points": [
+          720,
+          265,
+          764,
+          390
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          580,
+          222,
+          619,
+          320
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          552,
+          223,
+          584,
+          323
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.27,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 45,
+    "time_s": 4.4,
+    "total": 6,
+    "counts": {
+      "person": 5,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          377,
+          176,
+          405,
+          256
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          440,
+          182,
+          470,
+          259
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          577,
+          220,
+          619,
+          320
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          710,
+          268,
+          754,
+          388
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.97,
+        "box_points": [
+          541,
+          219,
+          578,
+          324
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.34,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 46,
+    "time_s": 4.5,
+    "total": 6,
+    "counts": {
+      "person": 5,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          376,
+          177,
+          407,
+          256
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          575,
+          219,
+          616,
+          318
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          440,
+          178,
+          471,
+          256
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          706,
+          267,
+          750,
+          388
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          536,
+          222,
+          578,
+          323
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.32,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 47,
+    "time_s": 4.6,
+    "total": 6,
+    "counts": {
+      "person": 5,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          376,
+          177,
+          406,
+          257
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          700,
+          266,
+          746,
+          388
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          443,
+          179,
+          474,
+          256
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          533,
+          223,
+          574,
+          319
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          573,
+          220,
+          611,
+          314
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.36,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 48,
+    "time_s": 4.7,
+    "total": 7,
+    "counts": {
+      "person": 5,
+      "car": 1,
+      "skateboard": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          570,
+          219,
+          598,
+          306
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          374,
+          177,
+          403,
+          257
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          441,
+          179,
+          468,
+          252
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          521,
+          218,
+          556,
+          314
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          696,
+          262,
+          730,
+          379
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.38,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      },
+      {
+        "name": "skateboard",
+        "percentage_probability": 99.86,
+        "box_points": [
+          704,
+          362,
+          724,
+          380
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 49,
+    "time_s": 4.8,
+    "total": 6,
+    "counts": {
+      "person": 5,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          372,
+          177,
+          403,
+          258
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          439,
+          180,
+          469,
+          250
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          512,
+          217,
+          553,
+          312
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.97,
+        "box_points": [
+          565,
+          217,
+          598,
+          306
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          691,
+          252,
+          722,
+          377
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.38,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 50,
+    "time_s": 4.9,
+    "total": 6,
+    "counts": {
+      "person": 5,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          372,
+          176,
+          401,
+          258
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          682,
+          254,
+          720,
+          376
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          437,
+          178,
+          467,
+          247
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          507,
+          214,
+          549,
+          316
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          554,
+          214,
+          596,
+          308
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.32,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 51,
+    "time_s": 5.0,
+    "total": 6,
+    "counts": {
+      "person": 5,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          371,
+          176,
+          401,
+          259
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          670,
+          254,
+          711,
+          372
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          503,
+          214,
+          541,
+          311
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          546,
+          215,
+          589,
+          305
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          435,
+          176,
+          460,
+          246
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.39,
+        "box_points": [
+          732,
+          47,
+          768,
+          97
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 52,
+    "time_s": 5.1,
+    "total": 6,
+    "counts": {
+      "person": 5,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          371,
+          177,
+          401,
+          259
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          667,
+          254,
+          708,
+          368
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.96,
+        "box_points": [
+          547,
+          209,
+          577,
+          304
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          501,
+          215,
+          539,
+          305
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          434,
+          174,
+          458,
+          246
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.37,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 53,
+    "time_s": 5.2,
+    "total": 6,
+    "counts": {
+      "person": 5,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          372,
+          179,
+          402,
+          258
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.82,
+        "box_points": [
+          543,
+          212,
+          571,
+          300
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          663,
+          253,
+          702,
+          362
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          496,
+          210,
+          533,
+          302
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 98.77,
+        "box_points": [
+          436,
+          175,
+          454,
+          203
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.41,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 54,
+    "time_s": 5.3,
+    "total": 6,
+    "counts": {
+      "person": 5,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.92,
+        "box_points": [
+          538,
+          213,
+          569,
+          299
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          372,
+          178,
+          401,
+          259
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          652,
+          249,
+          691,
+          361
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          495,
+          209,
+          533,
+          302
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 98.31,
+        "box_points": [
+          436,
+          177,
+          455,
+          204
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.36,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 55,
+    "time_s": 5.4,
+    "total": 7,
+    "counts": {
+      "person": 6,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          374,
+          179,
+          400,
+          258
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          641,
+          248,
+          683,
+          358
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.77,
+        "box_points": [
+          531,
+          208,
+          565,
+          298
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          489,
+          208,
+          527,
+          304
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 97.34,
+        "box_points": [
+          436,
+          178,
+          456,
+          203
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 98.47,
+        "box_points": [
+          407,
+          176,
+          427,
+          201
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.38,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 56,
+    "time_s": 5.5,
+    "total": 6,
+    "counts": {
+      "person": 5,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          527,
+          208,
+          562,
+          294
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          374,
+          179,
+          399,
+          259
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          480,
+          209,
+          521,
+          299
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          638,
+          248,
+          680,
+          356
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 95.26,
+        "box_points": [
+          436,
+          178,
+          457,
+          203
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.38,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 57,
+    "time_s": 5.6,
+    "total": 7,
+    "counts": {
+      "person": 6,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          526,
+          208,
+          555,
+          290
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          374,
+          178,
+          399,
+          260
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          478,
+          208,
+          517,
+          297
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          638,
+          244,
+          673,
+          353
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.71,
+        "box_points": [
+          398,
+          168,
+          422,
+          244
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 94.24,
+        "box_points": [
+          437,
+          178,
+          456,
+          203
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.34,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 58,
+    "time_s": 5.7,
+    "total": 5,
+    "counts": {
+      "person": 4,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          518,
+          203,
+          550,
+          292
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          469,
+          208,
+          510,
+          293
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.98,
+        "box_points": [
+          630,
+          235,
+          663,
+          348
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          378,
+          174,
+          403,
+          260
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.29,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 59,
+    "time_s": 5.8,
+    "total": 7,
+    "counts": {
+      "person": 6,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          465,
+          208,
+          508,
+          292
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          514,
+          204,
+          546,
+          288
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          623,
+          235,
+          660,
+          347
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          377,
+          174,
+          404,
+          261
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 97.46,
+        "box_points": [
+          436,
+          177,
+          456,
+          202
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.97,
+        "box_points": [
+          397,
+          175,
+          422,
+          263
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.29,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "frame": 60,
+    "time_s": 5.9,
+    "total": 7,
+    "counts": {
+      "person": 6,
+      "car": 1
+    },
+    "objects": [
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          511,
+          203,
+          544,
+          288
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 100.0,
+        "box_points": [
+          465,
+          207,
+          506,
+          293
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          623,
+          235,
+          658,
+          347
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.99,
+        "box_points": [
+          372,
+          175,
+          402,
+          262
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 99.9,
+        "box_points": [
+          395,
+          179,
+          422,
+          259
+        ]
+      },
+      {
+        "name": "person",
+        "percentage_probability": 97.39,
+        "box_points": [
+          436,
+          177,
+          456,
+          202
+        ]
+      },
+      {
+        "name": "car",
+        "percentage_probability": 99.29,
+        "box_points": [
+          732,
+          47,
+          768,
+          96
+        ]
+      }
+    ]
+  }
+]

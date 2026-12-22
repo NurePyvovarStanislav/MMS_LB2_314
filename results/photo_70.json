@@ -1,0 +1,32 @@
+[
+  {
+    "name": "bicycle",
+    "percentage_probability": 99.97,
+    "box_points": [
+      162,
+      108,
+      562,
+      447
+    ]
+  },
+  {
+    "name": "truck",
+    "percentage_probability": 92.01,
+    "box_points": [
+      475,
+      84,
+      687,
+      169
+    ]
+  },
+  {
+    "name": "dog",
+    "percentage_probability": 99.2,
+    "box_points": [
+      127,
+      222,
+      313,
+      539
+    ]
+  }
+]

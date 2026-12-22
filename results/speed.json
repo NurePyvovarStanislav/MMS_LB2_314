@@ -1,0 +1,158 @@
+[
+  {
+    "mode": "normal",
+    "side": 416,
+    "median_ms": 284.26,
+    "samples_ms": [
+      292.534,
+      272.784,
+      278.153,
+      284.964,
+      278.902,
+      284.26,
+      288.959
+    ],
+    "names": [
+      "bicycle",
+      "truck",
+      "dog"
+    ],
+    "threshold": 70,
+    "objects": [
+      {
+        "name": "bicycle",
+        "percentage_probability": 99.97,
+        "box_points": [
+          162,
+          108,
+          562,
+          447
+        ]
+      },
+      {
+        "name": "truck",
+        "percentage_probability": 92.01,
+        "box_points": [
+          475,
+          84,
+          687,
+          169
+        ]
+      },
+      {
+        "name": "dog",
+        "percentage_probability": 99.2,
+        "box_points": [
+          127,
+          222,
+          313,
+          539
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "fast",
+    "side": 320,
+    "median_ms": 185.625,
+    "samples_ms": [
+      184.203,
+      203.713,
+      179.991,
+      182.824,
+      187.783,
+      187.803,
+      185.625
+    ],
+    "names": [
+      "bicycle",
+      "truck",
+      "dog",
+      "tvmonitor"
+    ],
+    "threshold": 70,
+    "objects": [
+      {
+        "name": "bicycle",
+        "percentage_probability": 99.96,
+        "box_points": [
+          117,
+          105,
+          562,
+          438
+        ]
+      },
+      {
+        "name": "truck",
+        "percentage_probability": 76.2,
+        "box_points": [
+          479,
+          88,
+          693,
+          169
+        ]
+      },
+      {
+        "name": "dog",
+        "percentage_probability": 99.59,
+        "box_points": [
+          120,
+          225,
+          315,
+          534
+        ]
+      },
+      {
+        "name": "tvmonitor",
+        "percentage_probability": 98.56,
+        "box_points": [
+          0,
+          1,
+          66,
+          252
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "flash",
+    "side": 224,
+    "median_ms": 117.46,
+    "samples_ms": [
+      112.259,
+      115.717,
+      118.674,
+      117.46,
+      122.044,
+      117.626,
+      116.929
+    ],
+    "names": [
+      "bicycle",
+      "dog"
+    ],
+    "threshold": 70,
+    "objects": [
+      {
+        "name": "bicycle",
+        "percentage_probability": 99.87,
+        "box_points": [
+          208,
+          134,
+          571,
+          433
+        ]
+      },
+      {
+        "name": "dog",
+        "percentage_probability": 98.05,
+        "box_points": [
+          120,
+          229,
+          311,
+          529
+        ]
+      }
+    ]
+  }
+]
